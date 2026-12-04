@@ -10,9 +10,20 @@ import { errorHandler, notFound } from './middlewares/errorMiddleware.js';
 
 const app = express();
 
+// localhost and 127.0.0.1 are different origins to the browser.
+// The dev server is opened on either one, so both must be allowed.
+const clientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
+const allowedOrigins = new Set([clientUrl, 'http://localhost:5173', 'http://127.0.0.1:5173']);
+
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin(origin, callback) {
+      if (!origin || allowedOrigins.has(origin)) {
+        callback(null, true);
+        return;
+      }
+      callback(new Error('This origin is not allowed.'));
+    },
     credentials: true,
   })
 );
