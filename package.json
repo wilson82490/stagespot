@@ -1,0 +1,11 @@
+{
+  "name": "stagespot",
+  "private": true,
+  "description": "Marketplace for rehearsal rooms, galleries, and small theaters.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server"
+  }
+}

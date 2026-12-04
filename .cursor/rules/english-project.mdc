@@ -1,0 +1,20 @@
+---
+description: StageSpot is an English-language product
+alwaysApply: true
+---
+
+# English project
+
+StageSpot is written and shipped in English.
+
+- User-facing copy, UI labels, errors, empty states, emails, and notifications are in English.
+- Code identifiers, comments, commit messages, docs, and API messages are in English.
+- Do not add Spanish (or any other language) to the product unless a task explicitly asks for localization.
+
+```tsx
+// Bad
+<button>Guardar cambios</button>
+
+// Good
+<button>Save changes</button>
+```

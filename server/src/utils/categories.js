@@ -1,0 +1,2 @@
+export const SPACE_CATEGORIES = ['SALA_PROVA', 'SPAZIO_ESPOSITIVO', 'TEATRO'];
+export const USER_ROLES = ['ARTIST', 'HOST'];
