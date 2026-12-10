@@ -62,10 +62,10 @@ export default function MapView({ spaces = [], focus = null, onPick = null }) {
         scrollWheelZoom
         className="map-canvas"
       >
-        {/* Esri's public dark canvas. The path is {z}/{y}/{x}, not the usual {z}/{x}/{y}. */}
         <TileLayer
-          attribution="&copy; Esri, HERE, Garmin, OSM contributors"
-          url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+          maxZoom={19}
         />
         <FrameMap spaces={spaces} focus={focus} />
         {onPick ? <PickHandler onPick={onPick} /> : null}

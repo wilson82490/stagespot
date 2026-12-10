@@ -14,7 +14,7 @@ Finding a room for a band call, a one-night opening, or a short run usually mean
 - A 4-digit door PIN generated when the booking is confirmed.
 - AI match: describe the event and `gpt-4o-mini` recommends rooms from the real catalog.
 - Image upload to Cloudinary, or plain image URLs when Cloudinary is not configured.
-- Seed script with eight rooms in Milan, Rome, Florence, Turin, and Bologna.
+- Seed script with eight real venues in Milan, Rome, Florence, and Bologna. Rehearsal prices follow the rooms' public hourly rates. Theater and gallery hourly prices are demo rates for the booking flow.
 
 Stripe, Cloudinary, and OpenAI are optional for a local demo. The booking flow, uploads-by-URL, and a keyword search still work without those keys. The integration code for each service is complete.
 

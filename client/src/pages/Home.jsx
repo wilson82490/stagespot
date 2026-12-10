@@ -107,10 +107,11 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">Rehearsal · Gallery · Theater</p>
-          <h1>The right room, by the hour.</h1>
+          <h1>StageSpot</h1>
+          <p className="hero-tagline">The right room, by the hour.</p>
           <p className="lede">
-            StageSpot is a marketplace for rehearsal rooms, exhibition spaces, and small theaters.
-            Describe the event, or browse the map.
+            Discover rehearsal rooms, exhibition spaces, and small theaters. Describe the event,
+            or browse the map.
           </p>
         </div>
         <AiSearchBar onSearch={handleAiSearch} loading={searching} />
